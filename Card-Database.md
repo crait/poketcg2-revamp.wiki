@@ -1,1 +1,0 @@
-![ABRA_LV8](../catalog/art/ABRA_LV8.png)
